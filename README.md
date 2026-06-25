@@ -10,7 +10,8 @@
 │   ├── producer/        # SyncProducer（同期送信）
 │   ├── async_producer/  # AsyncProducer（非同期送信・高スループット）
 │   ├── consumer/        # パーティション直接指定のConsumer
-│   └── consumergroup/   # Consumer Group（本番推奨）
+│   ├── consumergroup/   # Consumer Group（本番推奨）
+│   └── topic/           # トピック作成、一覧、削除
 ├── internal/
 │   └── config/          # 共通設定
 ├── go.mod
